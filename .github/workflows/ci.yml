@@ -1,0 +1,33 @@
+# Site CI (MagicPencil AI Corporation). Runs on every PR to main. No secrets are used.
+# The checks themselves live in .github/ci/, which the guard check stops PRs from changing.
+name: ci
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  site-checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: head, persist-credentials: false }
+      - uses: actions/checkout@v4
+        with: { ref: "${{ github.event.pull_request.base.sha }}", path: base, persist-credentials: false }
+      # main's copy of the checker judges both trees.
+      - run: python3 base/.github/ci/check_site.py --compare base head
+
+  lighthouse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: head, persist-credentials: false, fetch-depth: 0 }
+      - uses: actions/checkout@v4
+        with: { ref: "${{ github.event.pull_request.base.sha }}", path: base, persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Changed files
+        run: git -C head diff --name-only --diff-filter=AM "${{ github.event.pull_request.base.sha }}" HEAD > changed.txt; cat changed.txt
+      - run: bash base/.github/ci/lighthouse.sh base head changed.txt
