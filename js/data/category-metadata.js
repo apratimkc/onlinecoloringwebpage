@@ -32,30 +32,14 @@ const categoryMetadata = {
     },
     animals: {
         name: 'Animals',
-        title: 'Animal Coloring Pages - Dogs, Cats, Dinosaurs & More | MagicPencil',
-        description: 'Free animal coloring pages for kids. Color cute dogs, cats, dinosaurs, birds, and wild animals. 15 printable animal coloring sheets.',
-        keywords: 'animal coloring pages, dog coloring, cat coloring, dinosaur coloring, wildlife coloring pages',
+        title: 'Animal Coloring Pages: Lion, Elephant, Owl & More | MagicPencil',
+        description: '15 free animal and toy pictures to color online, including a lion, an elephant, an owl, a penguin and a teddy bear.',
+        keywords: 'animal coloring pages, lion coloring page, elephant coloring page, owl coloring page, dinosaur coloring page',
         ogImage: '/assets/og-image.png',
         contentDescription: `
-            <h2>Free Animal Coloring Pages for Kids - Pets, Wildlife & More</h2>
-            <p>Discover our amazing collection of animal coloring pages featuring 15 pictures of creatures and toy friends! From beloved household pets like dogs, cats, and rabbits to exotic wildlife including elephants, lions, peacocks, and turtles, our free animal coloring sheets capture the beauty and diversity of the animal kingdom. Each animal coloring page is carefully designed with clear outlines and engaging details that make coloring fun for children of all ages, from toddlers to teens.</p>
-
-            <h3>Popular Pet Coloring Pages</h3>
-            <p>Children love coloring their favorite pets! Our animal category includes adorable dog coloring pages featuring various breeds, cute cat coloring sheets in playful poses, fluffy bunny rabbits, colorful birds, and more. These pet coloring pages help young animal lovers express their affection for their furry friends while developing artistic skills. Parents often use our pet coloring pages as a way to teach children about responsible pet ownership, animal care, and the special bond between humans and animals.</p>
-
-            <h3>Wild Animal Adventures</h3>
-            <p>Take children on a safari through our wild animal coloring collection! Color majestic elephants with their long trunks, powerful lions with flowing manes, graceful giraffes reaching for treetops, playful monkeys swinging through jungles, and gentle deer in forest clearings. Our wildlife coloring pages introduce children to animals they might never see in person, sparking curiosity about different habitats, ecosystems, and conservation. Teachers frequently use these animal coloring sheets as supplementary materials for zoology lessons, habitat studies, and endangered species education.</p>
-
-            <h3>Farm Animals and Barnyard Friends</h3>
-            <p>Visit the farm with our collection of barnyard animal coloring pages! Children can color friendly cows, woolly sheep, pink pigs, clucking chickens, neighing horses, and honking geese. Farm animal coloring pages are perfect for teaching young children about where food comes from, the sounds different animals make, and life on a farm. These coloring sheets work wonderfully for preschool farm-themed units, Old MacDonald sing-alongs, and country fair activities.</p>
-
-            <h3>Ocean Animals and Marine Life</h3>
-            <p>Dive underwater with our aquatic animal coloring pages featuring dolphins, sea turtles, playful seals, and colorful tropical fish. Ocean animal coloring sheets help children learn about marine ecosystems while exercising creativity. The flowing shapes of sea creatures provide excellent practice for color blending with our gradient tools, allowing kids to create realistic underwater effects with blues, greens, and shimmering patterns.</p>
-
-            <h3>Educational Value of Animal Coloring</h3>
-            <p>Animal coloring pages offer tremendous educational benefits beyond simple entertainment. As children color different animals, they learn to identify species, recognize unique animal features (stripes, spots, scales, feathers), and understand basic animal classification (mammals, birds, reptiles, fish). Coloring animals also teaches children about biodiversity, animal adaptations, and the importance of protecting wildlife habitats. Many parents and educators use our animal coloring sheets as springboards for discussions about animal behavior, life cycles, and environmental conservation.</p>
-
-            <p>Our tap-to-fill technology makes animal coloring accessible and frustration-free for even the youngest artists, while advanced gradient and pattern options allow older children to create museum-quality animal artwork. Whether your child dreams of becoming a veterinarian, zoologist, or wildlife photographer, our free animal coloring pages nurture that passion and provide hours of creative, educational fun!</p>
+            <h2>15 animal and toy pictures to color</h2>
+            <p>Choose a caterpillar, dinosaur, elephant, giraffe, hen, honey bee, ladybug, lion, owl, peacock or penguin. There are also two rabbit pictures, a rubber duckie and a teddy bear.</p>
+            <p>Pick a color, then tap a part of the picture to fill it.</p>
         `
     },
     princess: {
