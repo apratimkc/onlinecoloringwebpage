@@ -23,7 +23,7 @@ function detectPageType() {
 // ── Funnel ────────────────────────────────────────────────────────────────────
 
 function trackCategorySelected(categoryName, source) {
-    trackEvent('category_selected', { category_name: categoryName, source: source });
+    trackEvent('category_selected', { category_name: categoryName, ui_source: source });
 }
 
 function trackImageSelected(imageId, category, positionInGrid) {
@@ -130,7 +130,7 @@ function trackAffiliateWidgetImpression(category, pageType, productsShownAsins) 
 // ── Content & navigation ──────────────────────────────────────────────────────
 
 function trackRandomUsed(source, resultImageId) {
-    trackEvent('random_used', { source: source, result_image_id: resultImageId });
+    trackEvent('random_used', { ui_source: source, result_image_id: resultImageId });
 }
 
 function trackNextImageConfirmed(fromImageId, toImageId) {
