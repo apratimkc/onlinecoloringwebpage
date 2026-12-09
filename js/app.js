@@ -151,7 +151,7 @@ function initializeCategoryPage() {
     if (!imageGrid) return;
 
     if (images.length === 0) {
-        imageGrid.innerHTML = '<p class="loading-message">No images available in this category yet.</p>';
+        imageGrid.innerHTML = '<p class="loading-message" style="grid-column:1/-1">No pictures in this category yet. Try <a href="/categories/animals.html">Animals</a>, <a href="/categories/fantasy.html">Fantasy</a> or <a href="/categories/flowers.html">Flowers</a>.</p>';
         return;
     }
 
@@ -178,26 +178,17 @@ function initializeCategoryPage() {
 
         imageGrid.appendChild(card);
     });
-
-    // Add "work in progress" info tile at the end
-    const infoCard = document.createElement('div');
-    infoCard.className = 'image-card info-card';
-    infoCard.innerHTML = `
-        <div class="image-thumbnail info-thumbnail">
-            <div class="info-content">
-                <span class="info-icon">🎨</span>
-                <h4>More Coming Soon!</h4>
-                <p>We add new coloring pages every day</p>
-            </div>
-        </div>
-    `;
-    imageGrid.appendChild(infoCard);
 }
 
 /**
  * Initialize Homepage
  */
 function initializeHomepage() {
+    // Show the real picture count (the HTML says '80+' if scripts don't run)
+    document.querySelectorAll('.picture-count').forEach(el => {
+        el.textContent = getAllImages().length;
+    });
+
     // Track category card clicks
     document.querySelectorAll('.category-card[data-category]').forEach(card => {
         card.addEventListener('click', () => {

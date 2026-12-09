@@ -32,90 +32,36 @@ const categoryMetadata = {
     },
     animals: {
         name: 'Animals',
-        title: 'Animal Coloring Pages - Dogs, Cats, Dinosaurs & More | MagicPencil',
-        description: 'Free animal coloring pages for kids. Color cute dogs, cats, dinosaurs, birds, and wild animals. 50+ printable animal coloring sheets.',
-        keywords: 'animal coloring pages, dog coloring, cat coloring, dinosaur coloring, wildlife coloring pages',
+        title: 'Animal Coloring Pages: Lion, Elephant, Owl & More | MagicPencil',
+        description: '15 free animal and toy pictures to color online, including a lion, an elephant, an owl, a penguin and a teddy bear.',
+        keywords: 'animal coloring pages, lion coloring page, elephant coloring page, owl coloring page, dinosaur coloring page',
         ogImage: '/assets/og-image.png',
         contentDescription: `
-            <h2>Free Animal Coloring Pages for Kids - Pets, Wildlife & More</h2>
-            <p>Discover our amazing collection of animal coloring pages featuring over 50 different creatures from around the world! From beloved household pets like dogs, cats, and rabbits to exotic wildlife including elephants, lions, peacocks, and turtles, our free animal coloring sheets capture the beauty and diversity of the animal kingdom. Each animal coloring page is carefully designed with clear outlines and engaging details that make coloring fun for children of all ages, from toddlers to teens.</p>
-
-            <h3>Popular Pet Coloring Pages</h3>
-            <p>Children love coloring their favorite pets! Our animal category includes adorable dog coloring pages featuring various breeds, cute cat coloring sheets in playful poses, fluffy bunny rabbits, colorful birds, and more. These pet coloring pages help young animal lovers express their affection for their furry friends while developing artistic skills. Parents often use our pet coloring pages as a way to teach children about responsible pet ownership, animal care, and the special bond between humans and animals.</p>
-
-            <h3>Wild Animal Adventures</h3>
-            <p>Take children on a safari through our wild animal coloring collection! Color majestic elephants with their long trunks, powerful lions with flowing manes, graceful giraffes reaching for treetops, playful monkeys swinging through jungles, and gentle deer in forest clearings. Our wildlife coloring pages introduce children to animals they might never see in person, sparking curiosity about different habitats, ecosystems, and conservation. Teachers frequently use these animal coloring sheets as supplementary materials for zoology lessons, habitat studies, and endangered species education.</p>
-
-            <h3>Farm Animals and Barnyard Friends</h3>
-            <p>Visit the farm with our collection of barnyard animal coloring pages! Children can color friendly cows, woolly sheep, pink pigs, clucking chickens, neighing horses, and honking geese. Farm animal coloring pages are perfect for teaching young children about where food comes from, the sounds different animals make, and life on a farm. These coloring sheets work wonderfully for preschool farm-themed units, Old MacDonald sing-alongs, and country fair activities.</p>
-
-            <h3>Ocean Animals and Marine Life</h3>
-            <p>Dive underwater with our aquatic animal coloring pages featuring dolphins, sea turtles, playful seals, and colorful tropical fish. Ocean animal coloring sheets help children learn about marine ecosystems while exercising creativity. The flowing shapes of sea creatures provide excellent practice for color blending with our gradient tools, allowing kids to create realistic underwater effects with blues, greens, and shimmering patterns.</p>
-
-            <h3>Educational Value of Animal Coloring</h3>
-            <p>Animal coloring pages offer tremendous educational benefits beyond simple entertainment. As children color different animals, they learn to identify species, recognize unique animal features (stripes, spots, scales, feathers), and understand basic animal classification (mammals, birds, reptiles, fish). Coloring animals also teaches children about biodiversity, animal adaptations, and the importance of protecting wildlife habitats. Many parents and educators use our animal coloring sheets as springboards for discussions about animal behavior, life cycles, and environmental conservation.</p>
-
-            <p>Our tap-to-fill technology makes animal coloring accessible and frustration-free for even the youngest artists, while advanced gradient and pattern options allow older children to create museum-quality animal artwork. Whether your child dreams of becoming a veterinarian, zoologist, or wildlife photographer, our free animal coloring pages nurture that passion and provide hours of creative, educational fun!</p>
+            <h2>15 animal and toy pictures to color</h2>
+            <p>Choose a caterpillar, dinosaur, elephant, giraffe, hen, honey bee, ladybug, lion, owl, peacock or penguin. There are also two rabbit pictures, a rubber duckie and a teddy bear.</p>
+            <p>Pick a color, then tap a part of the picture to fill it.</p>
         `
     },
     princess: {
         name: 'Princess',
-        title: 'Princess Coloring Pages - Castles, Crowns & More | MagicPencil',
-        description: 'Beautiful princess coloring pages for kids. Color royal castles, crowns, gowns, and fairy tale princesses. Free printable princess sheets.',
-        keywords: 'princess coloring pages, castle coloring, crown coloring, fairy tale coloring, royal coloring pages',
+        title: 'Princess Category - No Pictures Yet | MagicPencil',
+        description: 'No princess pictures yet. Try our Animals, Fantasy or Flowers pictures instead.',
+        keywords: 'coloring pages for kids, online coloring',
         ogImage: '/assets/og-image.png',
         contentDescription: `
-            <h2>Magical Princess Coloring Pages - Castles, Crowns & Royal Adventures</h2>
-            <p>Enter a world of royal elegance with our enchanting collection of princess coloring pages! Perfect for children who love fairy tales, castles, and all things regal, our free princess coloring sheets feature beautiful crowns, majestic castles, elegant ball gowns, sparkling tiaras, and graceful princesses from magical kingdoms. Each princess coloring page is designed to inspire imagination and creativity, allowing young artists to bring their dream princess world to life with any colors they choose.</p>
-
-            <h3>Crown and Tiara Coloring Pages</h3>
-            <p>Every princess needs a beautiful crown! Our crown coloring pages showcase intricate royal tiaras adorned with jewels, flowers, and elegant designs. Children can color crowns with traditional gold and silver, or let their imagination run wild with rainbow gems, pink diamonds, and purple sapphires. These crown coloring sheets are perfect for birthday parties, princess-themed events, or pretend play activities. Many parents print our crown designs for children to color and wear at dress-up parties and royal tea parties.</p>
-
-            <h3>Castle Coloring Adventures</h3>
-            <p>Explore magnificent castle coloring pages featuring towering turrets, grand entrance gates, drawbridges, and flying flags. Our castle coloring sheets range from simple fortress designs perfect for preschoolers to elaborate palace illustrations that challenge older children with intricate architectural details. Coloring castles helps children develop spatial awareness, pattern recognition, and an appreciation for historical architecture while indulging in fairy tale fantasies.</p>
-
-            <h3>Princess Gowns and Royal Fashion</h3>
-            <p>Our princess coloring collection includes beautiful ball gowns with flowing skirts, delicate lace details, sparkling embellishments, and royal accessories. Children can experiment with color combinations to design their own unique princess fashion styles—perhaps a pink and purple ombre gown, a midnight blue dress with silver stars, or a spring-green dress with flower patterns. These fashion-forward coloring pages inspire creativity and help children develop color coordination skills and personal style preferences.</p>
-
-            <h3>Educational Benefits of Princess Coloring</h3>
-            <p>While princess coloring pages are undeniably fun, they also offer valuable learning opportunities. As children color royal scenes, they can learn about medieval history, castle architecture, different cultures' royal traditions, and even basic geometry through crown patterns and castle symmetry. Princess coloring activities encourage fine motor skill development through careful coloring of intricate details like crown jewels, dress embroidery, and castle windows.</p>
-
-            <p>Many educators use princess coloring pages to teach valuable life lessons embedded in fairy tales: kindness, courage, perseverance, and believing in yourself. Our princess coloring sheets can accompany read-aloud story times, complement lessons about real historical queens and princesses, or serve as quiet-time activities during school or home.</p>
-
-            <h3>Perfect for Parties and Special Occasions</h3>
-            <p>Princess coloring pages are incredibly popular for birthday parties, playdates, and special celebrations. Our free princess coloring sheets can be used as party activities, personalized party favors, or craft stations at princess-themed events. Children love taking home their colored masterpieces as keepsakes from memorable celebrations.</p>
-
-            <p>Whether your child is a future fashion designer, an aspiring architect who loves castles, or simply loves the magic of princess stories, our free princess coloring pages provide endless creative entertainment. With our easy tap-to-fill technology and advanced gradient options, every child can create their own royal masterpiece fit for a palace gallery!</p>
+            <h2>Other pictures to color</h2>
+            <p>We have no princess pictures to color right now. Try <a href="/categories/animals.html">Animals</a>, <a href="/categories/fantasy.html">Fantasy</a> or <a href="/categories/flowers.html">Flowers</a> instead.</p>
         `
     },
     unicorns: {
         name: 'Unicorns',
-        title: 'Unicorn Coloring Pages - Magical & Rainbow Unicorns | MagicPencil',
-        description: 'Magical unicorn coloring pages for kids. Color rainbow unicorns, flying unicorns, and cute baby unicorns. Free fantasy coloring sheets.',
-        keywords: 'unicorn coloring pages, rainbow unicorn, magical unicorn, fantasy coloring, cute unicorn coloring',
+        title: 'Unicorns Category - No Pictures Yet | MagicPencil',
+        description: 'No unicorn pictures yet. Try our Animals, Fantasy or Flowers pictures instead.',
+        keywords: 'coloring pages for kids, online coloring',
         ogImage: '/assets/og-image.png',
         contentDescription: `
-            <h2>Magical Unicorn Coloring Pages - Rainbow & Fantasy Unicorns</h2>
-            <p>Welcome to our enchanted collection of unicorn coloring pages, where magic and creativity come alive! Our free unicorn coloring sheets feature beautiful mythical unicorns with flowing manes, spiraling horns, and elegant poses perfect for children who believe in magic and fantasy. From baby unicorns with cute expressions to majestic flying unicorns soaring through starry skies, each unicorn coloring page invites young artists to create their own magical masterpiece with any rainbow of colors they imagine.</p>
-
-            <h3>Rainbow Unicorn Coloring Fun</h3>
-            <p>Unicorns and rainbows go together perfectly! Our rainbow unicorn coloring pages feature unicorns with multi-colored manes, tails that shimmer with all the colors of the rainbow, and magical backgrounds filled with clouds, stars, and rainbow arcs. Children love using our gradient tool to create stunning rainbow effects—transitioning from red to orange to yellow to green across a unicorn's flowing mane. These rainbow unicorn coloring sheets are perfect for teaching children about color transitions, the visible light spectrum, and how colors blend beautifully together.</p>
-
-            <h3>Flying Unicorns and Magical Scenes</h3>
-            <p>Our collection includes flying unicorn coloring pages showing these magical creatures soaring through cotton-candy clouds, leaping over moonlit castles, and prancing through enchanted forests. These dynamic unicorn poses help children develop spatial awareness and understand movement in art. The magical backgrounds—featuring stars, moons, flowers, and sparkles—provide additional coloring opportunities and allow children to create complete fantasy scenes rather than just isolated characters.</p>
-
-            <h3>Cute Baby Unicorns</h3>
-            <p>For younger children, our baby unicorn coloring pages offer simpler designs with adorable features: big eyes, small horns, fluffy manes, and playful poses. These cute unicorn coloring sheets are perfect for preschoolers and kindergarteners who are developing their coloring skills. Baby unicorns are less intimidating to color than complex magical scenes, building confidence in young artists while still delivering the unicorn magic children adore.</p>
-
-            <h3>Educational Magic: Learning Through Unicorn Coloring</h3>
-            <p>While unicorn coloring pages are pure fantasy fun, they also provide real educational benefits. Coloring unicorns helps children develop fine motor control, color recognition, and creative decision-making. Our unicorn coloring sheets often include intricate details in manes, tails, and magical accessories, which help children practice patience, focus, and attention to detail. Many parents and teachers use unicorn coloring as a calming activity that reduces anxiety and promotes mindfulness in children.</p>
-
-            <p>Unicorns also provide opportunities to discuss mythology, storytelling, and cultural traditions around the world. Different cultures have different unicorn legends, and coloring time can become learning time as children discover how unicorns appear in Scottish folklore, Chinese mythology, and medieval European tales.</p>
-
-            <h3>Perfect for Unicorn-Themed Parties and Gifts</h3>
-            <p>Unicorn coloring pages are incredibly popular for birthday parties, sleepovers, and unicorn-themed celebrations. Our free unicorn coloring sheets can serve as party activities, craft stations, or personalized party favors. Children love coloring unicorns together, comparing their color choices, and taking home their magical creations. Many parents also use our unicorn coloring pages to create personalized greeting cards, bedroom decorations, or gifts for friends and family.</p>
-
-            <p>Whether your child believes in unicorns, loves fantasy stories, or simply enjoys magical creatures, our free unicorn coloring pages offer hours of enchanting entertainment. With our tap-to-fill technology and advanced rainbow gradient options, every child can create unicorn art worthy of a magical kingdom!</p>
+            <h2>Other pictures to color</h2>
+            <p>We have no unicorn pictures to color right now. Try <a href="/categories/animals.html">Animals</a>, <a href="/categories/fantasy.html">Fantasy</a> or <a href="/categories/flowers.html">Flowers</a> instead.</p>
         `
     },
     vehicles: {
@@ -216,36 +162,13 @@ const categoryMetadata = {
     },
     holidays: {
         name: 'Holidays',
-        title: 'Holiday Coloring Pages - Christmas, Easter, Halloween & More | MagicPencil',
-        description: 'Festive holiday coloring pages. Color Christmas trees, Easter eggs, Halloween pumpkins, and more seasonal celebrations.',
-        keywords: 'holiday coloring pages, Christmas coloring, Easter coloring, Halloween coloring, seasonal coloring pages',
+        title: 'Holiday Coloring Pages: Gift Box, Balloon & Kite | MagicPencil',
+        description: 'Three free pictures to color online: a gift box, a hot air balloon and a kite.',
+        keywords: 'gift box coloring page, hot air balloon coloring page, kite coloring page',
         ogImage: '/assets/og-image.png',
         contentDescription: `
-            <h2>Festive Holiday Coloring Pages - Celebrate Every Season</h2>
-            <p>Celebrate all year long with our joyful collection of holiday coloring pages! From winter holidays like Christmas and Hanukkah to spring celebrations like Easter and Mother's Day, summer fun like the Fourth of July to autumn festivities like Halloween and Thanksgiving, our free holiday coloring sheets capture the magic, traditions, and excitement of every special celebration throughout the year. Each holiday coloring page is designed to teach children about cultural traditions, seasonal celebrations, and the values of giving, gratitude, and togetherness that holidays represent.</p>
-
-            <h3>Christmas Coloring Pages - Winter Wonderland</h3>
-            <p>Get into the holiday spirit with our Christmas coloring collection featuring beautifully decorated Christmas trees with ornaments and stars, jolly Santa Claus preparing for his magical journey, Santa's busy workshop with elves building toys, prancing reindeer led by Rudolph's red nose, festive wreaths and holly, sparkling snowflakes, cozy fireplaces with stockings hung carefully, wrapped presents waiting to be opened, gingerbread houses decorated with candy, and peaceful nativity scenes. Christmas coloring pages are perfect for countdown calendars, classroom December activities, holiday parties, and quiet family evenings during the busy holiday season.</p>
-
-            <h3>Halloween Coloring Pages - Spooky Fun</h3>
-            <p>Get spooky with our Halloween coloring pages featuring carved jack-o'-lanterns with glowing faces, friendly ghosts floating through haunted houses, black cats with arched backs, witches flying on broomsticks across full moons, cute monsters with silly expressions, trick-or-treat candy bags overflowing with sweets, creaky haunted mansions, autumn leaves falling, and costumed children going door-to-door. Halloween coloring sheets are enormously popular for classroom parties, Halloween party activities, and October craft projects. Children love choosing whether to make their Halloween coloring pages scary or silly by selecting appropriate color schemes.</p>
-
-            <h3>Easter and Spring Holiday Coloring</h3>
-            <p>Welcome spring with our Easter coloring pages featuring decorated Easter eggs with intricate patterns and designs, fluffy Easter bunnies carrying baskets, spring chicks hatching from eggs, colorful Easter baskets filled with goodies, blooming spring flowers like tulips and daffodils, and joyful spring scenes. Easter egg coloring pages are especially popular because children can design their own unique egg patterns using stripes, dots, flowers, geometric shapes, and any color combinations they imagine. Many families use our Easter coloring sheets as part of their Easter celebration traditions.</p>
-
-            <h3>Thanksgiving and Autumn Celebrations</h3>
-            <p>Give thanks with our Thanksgiving coloring pages featuring traditional turkeys with fan-shaped tail feathers, cornucopias overflowing with harvest fruits and vegetables, autumn leaves in brilliant reds, oranges, and yellows, pumpkin patches ready for harvest, Pilgrim hats and Native American headdresses teaching about Thanksgiving history, and family feast tables set with delicious holiday foods. Thanksgiving coloring sheets provide opportunities to discuss gratitude, harvest traditions, seasonal changes, and the importance of family gathering and giving thanks.</p>
-
-            <h3>Additional Holiday Celebrations</h3>
-            <p>Our holiday collection also includes coloring pages for Valentine's Day hearts and flowers teaching about love and friendship, Fourth of July fireworks and American flags celebrating independence, St. Patrick's Day shamrocks and leprechauns, Hanukkah menorahs and dreidels, New Year's celebrations with clocks striking midnight, Mother's Day and Father's Day cards and gifts, birthday cakes and party celebrations, and many more special occasions throughout the calendar year.</p>
-
-            <h3>Cultural Learning Through Holiday Coloring</h3>
-            <p>Holiday coloring pages provide excellent opportunities for cultural education. As children color different holiday traditions, parents and teachers can discuss how various cultures celebrate differently, the historical origins of different holidays, traditional foods and customs associated with celebrations, and values like generosity, gratitude, remembrance, and community that many holidays emphasize. Our holiday coloring sheets can accompany multicultural studies, history lessons, and discussions about respecting and appreciating diverse cultural traditions.</p>
-
-            <h3>Holiday Crafts and Activities</h3>
-            <p>Holiday coloring pages are incredibly versatile for craft projects! Children can color holiday images and then cut them out to create greeting cards for family members, decorations for home or classroom, gift tags for presents, ornaments for holiday trees, banner decorations for parties, or scrapbook memories of special celebrations. Our free holiday coloring sheets provide affordable, creative activities for every celebration throughout the year.</p>
-
-            <p>Join the celebration with our free holiday coloring pages today! Whether your family celebrates one holiday tradition or many, our holiday coloring collection helps children learn about, appreciate, and participate in the joy of special celebrations all year long. Happy holidays and happy coloring!</p>
+            <h2>Three pictures to color</h2>
+            <p>This category has a <a href="/color/holidays/gift-box.html">gift box</a>, a <a href="/color/holidays/hot-air-balloon.html">hot air balloon</a> and a <a href="/color/holidays/kite.html">kite</a>. Pick a color, then tap a part of the picture to fill it.</p>
         `
     },
     ocean: {

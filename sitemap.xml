@@ -27,7 +27,14 @@
 
     <url>
         <loc>https://magicpencil.fun/about.html</loc>
-        <lastmod>2026-04-26</lastmod>
+        <lastmod>2026-12-09</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.5</priority>
+    </url>
+
+    <url>
+        <loc>https://magicpencil.fun/faq.html</loc>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.5</priority>
     </url>
@@ -63,35 +70,35 @@
 
     <url>
         <loc>https://magicpencil.fun/blog/flower-coloring-pages.html</loc>
-        <lastmod>2026-04-27</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 
     <url>
         <loc>https://magicpencil.fun/blog/alphabet-coloring-pages.html</loc>
-        <lastmod>2026-04-27</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 
     <url>
         <loc>https://magicpencil.fun/blog/unicorn-coloring-pages.html</loc>
-        <lastmod>2026-04-27</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 
     <url>
         <loc>https://magicpencil.fun/blog/elephant-coloring-pages.html</loc>
-        <lastmod>2026-04-27</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 
     <url>
         <loc>https://magicpencil.fun/blog/animal-coloring-pages.html</loc>
-        <lastmod>2026-04-27</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
@@ -127,14 +134,14 @@
 
     <url>
         <loc>https://magicpencil.fun/categories/princess.html</loc>
-        <lastmod>2026-04-26</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
         <loc>https://magicpencil.fun/categories/unicorns.html</loc>
-        <lastmod>2026-04-26</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -162,7 +169,7 @@
 
     <url>
         <loc>https://magicpencil.fun/categories/holidays.html</loc>
-        <lastmod>2026-04-26</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
