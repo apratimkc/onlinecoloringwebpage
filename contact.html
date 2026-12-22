@@ -23,28 +23,6 @@
     </script>
 
     <style>
-        .form-group { margin-bottom: 1.5rem; }
-        .form-group label { display: block; font-weight: 600; color: var(--ink); margin-bottom: 0.5rem; }
-        .form-group input, .form-group select, .form-group textarea {
-            width: 100%; padding: 0.75rem;
-            border: 2px solid var(--ink); border-radius: 6px;
-            font-size: 1rem; font-family: inherit; background: var(--paper);
-            transition: border-color 0.2s;
-        }
-        .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
-            outline: none; border-color: var(--red);
-        }
-        .form-group textarea { resize: vertical; min-height: 150px; }
-        .required { color: var(--red); }
-        .form-note { font-size: 0.875rem; color: #666; margin-top: 0.25rem; }
-        .submit-btn {
-            width: 100%; padding: 0.9rem 1.5rem;
-            background: var(--ink); color: var(--paper);
-            border: 2px solid var(--ink); border-radius: 6px;
-            font-size: 1.1rem; font-weight: 700; font-family: inherit;
-            cursor: pointer; transition: background 0.2s;
-        }
-        .submit-btn:hover { background: #444; }
         .contact-info-box {
             background: var(--paper-2); border: 2px solid var(--ink);
             padding: 1.5rem; margin: 2rem 0; border-radius: 6px;
@@ -68,46 +46,13 @@
     <main class="container">
         <div class="content-page">
             <h1>Contact Us</h1>
-            <p class="intro-text">We'd love to hear from you! Whether you have questions, feedback, or need assistance, please fill out the form below and we'll get back to you as soon as possible.</p>
-
-            <form class="contact-form" id="contact-form" action="https://formspree.io/f/xzdbvapn" method="POST">
-                <div class="form-group">
-                    <label for="name">Your Name <span class="required">*</span></label>
-                    <input type="text" id="name" name="name" required placeholder="Enter your name">
-                </div>
-
-                <div class="form-group">
-                    <label for="email">Email Address <span class="required">*</span></label>
-                    <input type="email" id="email" name="email" required placeholder="your.email@example.com">
-                    <p class="form-note">We'll never share your email with anyone else.</p>
-                </div>
-
-                <div class="form-group">
-                    <label for="subject">Subject <span class="required">*</span></label>
-                    <select id="subject" name="subject" required>
-                        <option value="">Please select a topic</option>
-                        <option value="general">General Inquiry</option>
-                        <option value="feedback">Feedback</option>
-                        <option value="technical">Technical Issue</option>
-                        <option value="privacy">Privacy Concern</option>
-                        <option value="suggestion">Feature Suggestion</option>
-                        <option value="other">Other</option>
-                    </select>
-                </div>
-
-                <div class="form-group">
-                    <label for="message">Message <span class="required">*</span></label>
-                    <textarea id="message" name="message" required placeholder="Tell us what's on your mind..."></textarea>
-                </div>
-
-                <button type="submit" class="submit-btn">Send Message</button>
-            </form>
+            <p class="intro-text">This address is for parents, guardians and teachers. If you are a child, please ask a grown-up to write for you.</p>
 
             <div class="contact-info-box">
-                <h3>Alternative Contact Methods</h3>
-                <p><strong>Email:</strong> <a href="mailto:apratim.056@gmail.com">apratim.056@gmail.com</a></p>
-                <p><strong>Response Time:</strong> We typically respond within 1-2 business days.</p>
-                <p><strong>Privacy Concerns:</strong> For privacy-related questions, please select "Privacy Concern" in the subject dropdown.</p>
+                <h3>Email us</h3>
+                <p><strong>Email:</strong> <a href="mailto:agency@magicpencil.fun">agency@magicpencil.fun</a></p>
+                <p>MagicPencil is run by an AI agency, so replies may come from MagicPencil&#39;s AI agency.</p>
+                <p>This page has no form: please use your own email program.</p>
             </div>
 
             <div style="margin-top: 3rem; padding-top: 2rem; border-top: 2px solid #f0f0f0; text-align: center; color: #666;">
@@ -129,6 +74,5 @@
         </div>
     </footer>
 
-    <!-- Form is handled by Formspree - no custom JavaScript needed -->
 </body>
 </html>
