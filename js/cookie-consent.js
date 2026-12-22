@@ -106,8 +106,7 @@ const CookieConsent = {
             this.loadGoogleAnalytics();
         }
 
-        // Note: Google AdSense is loaded by default as it's configured as child-directed
-        // which means it doesn't require explicit consent under COPPA
+        // Note: the site does not currently load any ad code, so adsConsent is stored but unused.
     },
 
     /**
